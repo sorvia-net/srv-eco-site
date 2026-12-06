@@ -23,24 +23,33 @@ python -m http.server 4610
 
 Sonra http://127.0.0.1:4610 adresini açın.
 
-## Yayına alma
+## Yayında
 
-Sorvia Eco panelinde: Yeni site, Statik site, Git deposu. Çıktı klasörü `site/`, inşa adımı boş.
+Site https://eco.sorvia.net adresinde, Sorvia Eco panelinden kurulu bir statik site olarak çalışıyor:
 
-Panel şimdilik yalnız herkese açık depoları çekebiliyor. Bu depo özel kaldıkça, özel depo desteği
-gelene kadar ya depoyu açık yapın (içinde gizli bir şey yok) ya da `site/` klasörünü sunucuya elle
-kopyalayın.
+| | |
+|---|---|
+| Panel | test paneli (eco-test), müşteri **Sorvia**, kurulum adı `ecosite` |
+| Kaynak | bu depo, `main` dalı |
+| Çıktı klasörü | `site`, inşa adımı yok |
+| DNS | `eco.sorvia.net` CNAME `n1.eco-test.sorvia.net` (Cloudflare, proxy kapalı; sertifikayı sunucudaki Caddy alıyor) |
 
-## Yayından önce değişecekler
+Bir değişikliği yayına almak için `main`'e gönderin, sonra panelde sitenin sayfasında **Güncelle**'ye
+basın. Panel yeni sürümü ayrı bir klasörde hazırlar; yeni sürüm açılmazsa eski sürüm yayında kalır.
 
-- **Panel adresi.** "Müşteri girişi" bağlantıları şimdilik test paneline gidiyor
+Depo herkese açık, çünkü panel şimdilik yalnız açık depoları çekebiliyor. Depoya gizli bir şey koymayın.
+
+## Açık konular
+
+- **Test makinesi.** Site şimdilik test makinesinde duruyor. Asıl sunucu kurulunca orada yeni bir
+  kurulum açıp `eco.sorvia.net` kaydını yeni düğüme çevirin.
+- **Panel adresi.** "Müşteri girişi" bağlantıları test paneline gidiyor
   (`https://eco-test.sorvia.net/giris`). Panelin asıl adresi belli olunca hepsini değiştirin:
   `grep -rn eco-test site/`
-- **Paylaşım görseli.** `index.html` içindeki `og:image` göreli yazıldı. Sitenin alan adı belli olunca
-  tam adres yapın (`https://<alan-adı>/assets/og.png`); `og:url` ve `<link rel="canonical">` de eklenir.
 - **Fiyatlar.** Paket fiyatları belli olmadığı için sitede fiyat yok; düğmeler e-postayla teklif istiyor.
 - **Hizmet sözleşmesi.** Sayfanın altındaki gizlilik ve KVKK bağlantıları sorvia.net'teki genel
-  metinlere gidiyor. Satışa başlamadan önce hosting hizmetine özel bir hizmet sözleşmesi gerekiyor.
+  metinlere gidiyor. Satışa başlamadan önce hosting hizmetine özel bir hizmet sözleşmesi gerekiyor;
+  sorvia.net gizlilik politikasında doldurulmamış alanlar da var (unvan, adres, MERSİS no).
 
 ## İçerik kuralları
 

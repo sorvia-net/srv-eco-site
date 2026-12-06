@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorvia Eco: Türkçe panelli web hosting</title>
+  <meta name="description" content="Statik siteler ve Node.js uygulamaları için web hosting. Git deposundan kurulum, kendiliğinden SSL, güvenli güncelleme; Türkçe panel ve destek.">
+  <meta name="theme-color" content="#000000">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Sorvia Eco">
+  <meta property="og:title" content="Sorvia Eco: Türkçe panelli web hosting">
+  <meta property="og:description" content="Alan adınızı yazın, gerisi panelin işi. Statik siteler ve Node.js uygulamaları için web hosting.">
+  <!-- Alan adı belli olunca tam adres yapın: https://<alan-adı>/assets/og.png (README.md) -->
+  <meta property="og:image" content="assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/poppins-500-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <!-- Simgeler panelin simge setinden (srv-eco: components/ui.tsx) -->
+    <symbol id="i-kurulum" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16ZM3.3 7 12 12l8.7-5M12 22V12"/></symbol>
+    <symbol id="i-kilit" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-alan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></symbol>
+    <symbol id="i-yenile" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.8-4M4 4v4h4M4 13a8 8 0 0 0 14.8 4M20 20v-4h-4"/></symbol>
+    <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12 15h5"/></symbol>
+    <symbol id="i-veritabani" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="2.5"/><path d="M4 5.5v13c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-13M4 12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5"/></symbol>
+    <symbol id="i-kalkan" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6Zm-3 9 2 2 4-4"/></symbol>
+    <symbol id="i-anahtar" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m10.8 12.2 8.2-8.2m-3 3 2 2m-4-1 2 2"/></symbol>
+    <symbol id="i-tik" viewBox="0 0 16 16"><path d="m3.5 8.5 3 3 6-7"/></symbol>
+  </svg>
+
+  <a class="atla" href="#icerik">İçeriğe geç</a>
+
+  <header class="ust">
+    <a class="marka" href="#" aria-label="Sorvia Eco, sayfanın başı"><b aria-hidden="true">S</b>Sorvia Eco</a>
+    <nav class="ust-menu" aria-label="Bölümler">
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#nasil">Nasıl çalışır</a>
+      <a href="#paketler">Paketler</a>
+      <a href="#sss">SSS</a>
+    </nav>
+    <div class="ust-sag">
+      <a class="giris-bag" href="https://eco-test.sorvia.net/giris">Müşteri girişi</a>
+      <a class="btn kk" href="mailto:hello@sorvia.net?subject=Sorvia%20Eco%20web%20hosting%20teklifi&amp;body=Merhaba%2C%0D%0A%0D%0AAlan%20ad%C4%B1m%3A%20%0D%0ASite%20t%C3%BCr%C3%BC%20(statik%20site%20ya%20da%20Node.js)%3A%20%0D%0AKa%C3%A7%20site%3A%20%0D%0AGit%20deposu%20(varsa)%3A%20%0D%0A">Teklif isteyin</a>
+      <details class="menu">
+        <summary aria-label="Menü"><span></span></summary>
+        <nav class="menu-ic" aria-label="Bölümler">
+          <a href="#ozellikler">Özellikler</a>
+          <a href="#nasil">Nasıl çalışır</a>
+          <a href="#paketler">Paketler</a>
+          <a href="#sss">SSS</a>
+          <hr>
+          <a href="https://eco-test.sorvia.net/giris">Müşteri girişi</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="giris">
+      <div class="kap">
+        <div class="giris-metin">
+          <span class="durum">Web hosting açık, oyun ve VPS yakında</span>
+          <h1><span>Alan adınızı yazın,</span> <span>gerisi panelin işi.</span></h1>
+          <p class="on">Sorvia Eco, statik sitenizi ya da Node.js uygulamanızı git deposundan kurar ve SSL sertifikasını kendisi alır. Güncellerken eski sürüm, yenisi hazır olana kadar yayında kalır. Panel de destek de Türkçe.</p>
+          <div class="eylem">
+            <a class="btn" href="mailto:hello@sorvia.net?subject=Sorvia%20Eco%20web%20hosting%20teklifi&amp;body=Merhaba%2C%0D%0A%0D%0AAlan%20ad%C4%B1m%3A%20%0D%0ASite%20t%C3%BCr%C3%BC%20(statik%20site%20ya%20da%20Node.js)%3A%20%0D%0AKa%C3%A7%20site%3A%20%0D%0AGit%20deposu%20(varsa)%3A%20%0D%0A">Teklif isteyin</a>
+            <a class="btn ik-hap" href="#panel">Paneli inceleyin</a>
+          </div>
+        </div>
+
+        <div class="sahne" role="img" aria-label="Panelde yeni site kurulumu: magaza.example.com için kaynak kod, inşa, servisler ve sağlık testi adımları tamamlanıyor, site çalışıyor. Yanında alan adı sağlayıcısına eklenecek CNAME kaydı.">
+          <div class="halka halka-ince"></div>
+          <div class="halka halka-kalin"></div>
+          <div class="kart-cam kurulum">
+            <div class="k-bas"><strong>Yeni site</strong><span class="k-tur">Node.js uygulaması</span></div>
+            <div class="k-alan"><span class="yazilan">magaza.example.com</span><span class="imlec"></span></div>
+            <ol class="adimlar">
+              <li style="--t:2s"><i class="im bekle"></i><i class="im tamam"><svg viewBox="0 0 16 16"><use href="#i-tik"/></svg></i><span>Kaynak kod</span><small>main</small></li>
+              <li style="--t:2.45s"><i class="im bekle"></i><i class="im tamam"><svg viewBox="0 0 16 16"><use href="#i-tik"/></svg></i><span>İnşa</span><small>npm run build</small></li>
+              <li style="--t:2.9s"><i class="im bekle"></i><i class="im tamam"><svg viewBox="0 0 16 16"><use href="#i-tik"/></svg></i><span>Servisler</span><small>Node.js 22</small></li>
+              <li style="--t:3.3s"><i class="im bekle"></i><i class="im tamam"><svg viewBox="0 0 16 16"><use href="#i-tik"/></svg></i><span>Sağlık testi</span><small>200</small></li>
+            </ol>
+            <div class="k-alt">
+              <div class="k-durum"><span class="kuruluyor">Kuruluyor</span><span class="calisiyor">Çalışıyor</span></div>
+              <span class="k-adres">https://magaza.example.com</span>
+            </div>
+          </div>
+          <div class="kart-cam dns">
+            <strong>DNS kaydı</strong>
+            <dl class="dns-kayit"><dt>Tür</dt><dd>CNAME</dd><dt>Ad</dt><dd>magaza.example.com</dd><dt>Hedef</dt><dd>web-01.example.net</dd></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum panel-bolum" id="panel">
+      <div class="kap">
+        <div class="bolum-bas">
+          <h2>Sitenizi bu panelden yönetirsiniz</h2>
+          <p>Görüntüler gerçek panelden alındı; alan adları ve müşteri bilgileri örnektir.</p>
+        </div>
+        <div class="galeri" role="radiogroup" aria-label="Panel görüntüleri">
+          <input type="radio" name="galeri" id="g-genel" checked><label for="g-genel">Genel bakış</label>
+          <input type="radio" name="galeri" id="g-site"><label for="g-site">Site sayfası</label>
+          <input type="radio" name="galeri" id="g-yeni"><label for="g-yeni">Yeni site</label>
+          <input type="radio" name="galeri" id="g-tel"><label for="g-tel">Telefonda</label>
+          <div class="cerceve">
+            <figure class="f-genel">
+              <img class="ekran" src="assets/panel/genel-bakis.webp" width="1920" height="1200" loading="lazy" alt="Müşteri panelinin genel bakış sayfası: siteler, paket kullanımı ve son işlemler.">
+              <figcaption>Sitelerinizin durumu, paketinizin ne kadarını kullandığınız ve son işlemler.</figcaption>
+            </figure>
+            <figure class="f-site">
+              <img class="ekran" src="assets/panel/site-sayfasi.webp" width="1920" height="1200" loading="lazy" alt="Bir sitenin panel sayfası: başlat, durdur ve güncelle düğmeleri, site araçları ve DNS kaydı.">
+              <figcaption>Başlatma, durdurma ve güncelleme düğmeleri, site araçları ve DNS yönergesi sitenin kendi sayfasında.</figcaption>
+            </figure>
+            <figure class="f-yeni">
+              <img class="ekran" src="assets/panel/yeni-site.webp" width="1920" height="1200" loading="lazy" alt="Yeni site formu: site türü, alan adı ve git deposu alanları.">
+              <figcaption>Site türünü seçin, alan adını ve git deposunun adresini yazın. Kurulum düğmeye bastığınızda başlar.</figcaption>
+            </figure>
+            <figure class="f-tel">
+              <div class="telefonlar">
+                <img src="assets/panel/telefon-genel.webp" width="780" height="1688" loading="lazy" alt="Telefonda müşteri panelinin genel bakış sayfası.">
+                <img src="assets/panel/telefon-site.webp" width="780" height="1688" loading="lazy" alt="Telefonda bir sitenin panel sayfası.">
+              </div>
+              <figcaption>Panel telefonda da aynı işleri yapar.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum" id="ozellikler">
+      <div class="kap">
+        <div class="bolum-bas">
+          <h2>Bugün panelde olanlar</h2>
+          <p>Bu listedekilerin hepsi bugün çalışıyor. Henüz gelmeyenleri ayrıca yazdık.</p>
+        </div>
+        <ul class="ozellikler">
+          <li><span class="simge"><svg class="ik"><use href="#i-kurulum"/></svg></span><h3>Statik site ve Node.js</h3><p>Düz HTML ya da React, Vite, Astro çıktısı; Next.js, Express gibi Node.js 22 ve 24 uygulamaları. Kurulum git deposundan yapılır.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-kilit"/></svg></span><h3>Kendiliğinden SSL</h3><p>Her alan adına ücretsiz sertifika alınır ve süresi dolmadan yenilenir. Kök alan adına www yönlendirmesi de eklenir.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-alan"/></svg></span><h3>Kendi alan adınız</h3><p>Alan adınızı taşımanız gerekmez. Panel, alan adı sağlayıcınızda hangi kaydı açacağınızı gösterir.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-yenile"/></svg></span><h3>Başlatın, durdurun, güncelleyin</h3><p>Hepsi tek düğme. Güncellerken yeni sürüm ayrı bir klasörde hazırlanır, eski sürüm o sırada yayında kalır. Yeni sürüm açılmazsa site önceki sürüme döner.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-terminal"/></svg></span><h3>Canlı kayıtlar</h3><p>Uygulamanızın çıktısını panelden canlı izleyin. Hata ararken sunucuya bağlanmanız gerekmez.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-veritabani"/></svg></span><h3>PostgreSQL veritabanı</h3><p>Node.js uygulamanıza kendi veritabanı açılır; bağlantı adresi DATABASE_URL ortam değişkeniyle gelir.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-kalkan"/></svg></span><h3>Her site kendi alanında</h3><p>Her site sunucuda ayrı bir Linux kullanıcısıyla çalışır. Bir sitedeki sorun öteki sitelerin dosyalarına ulaşamaz.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-anahtar"/></svg></span><h3>Hesabınız sizde</h3><p>Parolanızı kendiniz belirlersiniz, unutursanız e-postayla yenilersiniz. Açık oturumlarınızı görür, öteki cihazlardakileri tek düğmeyle kapatırsınız.</p></li>
+        </ul>
+        <div class="yakinda">
+          <h3>Yakında</h3>
+          <ul>
+            <li>Yedekler</li>
+            <li>Dosya yöneticisi</li>
+            <li>Özel git depoları</li>
+            <li>Zamanlanmış işler</li>
+            <li>E-posta hesapları</li>
+            <li>Ölçümler</li>
+            <li>Ücretsiz alt alan adı</li>
+            <li>PHP ve WordPress</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum" id="nasil">
+      <div class="kap">
+        <div class="bolum-bas">
+          <h2>Nasıl çalışır</h2>
+          <p>Sizden istenen tek teknik iş, alan adınıza bir DNS kaydı eklemek. Gerisini panel yapar.</p>
+        </div>
+        <ol class="akis">
+          <li><span class="no">1</span><h3>Hesabınız açılır</h3><p>Bize yazın, paketinizi birlikte seçelim. Hesabınız açılınca parolanızı belirleyeceğiniz bağlantı e-postanıza gelir.</p></li>
+          <li><span class="no">2</span><h3>Sitenizi tanımlarsınız</h3><p>Panelde site türünü seçer, alan adınızı ve git deposunun adresini yazarsınız.</p></li>
+          <li><span class="no">3</span><h3>DNS kaydını eklersiniz</h3><p>Panel, alan adı sağlayıcınızda açmanız gereken kaydı gösterir:</p>
+            <dl class="dns-kayit"><dt>Tür</dt><dd>CNAME</dd><dt>Ad</dt><dd>magaza.example.com</dd><dt>Hedef</dt><dd>web-01.example.net</dd></dl>
+          </li>
+          <li><span class="no">4</span><h3>Siteniz yayında</h3><p>Kayıt yayıldığında siteniz açılır, SSL sertifikası kendiliğinden kurulur.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bolum" id="paketler">
+      <div class="kap">
+        <div class="bolum-bas">
+          <h2>Paketler</h2>
+          <p>Fiyatı sitenizin ihtiyacına göre birlikte belirliyoruz. Ne kurmak istediğinizi yazın, teklifimizi e-postayla gönderelim.</p>
+        </div>
+        <div class="paketler">
+          <article class="paket ana">
+            <div class="p-bas">
+              <span class="mod-ikon hm" aria-hidden="true">HM</span>
+              <div><h3>Web hosting</h3><span class="p-kod">srvHM</span></div>
+              <span class="rozet acik">Açık</span>
+            </div>
+            <p>Statik siteler ve Node.js uygulamaları için. Site sayısı ve sunucu kaynakları paketinize göre ayarlanır.</p>
+            <ul class="tikli">
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-tik"/></svg>Kendi alan adınız ve ücretsiz SSL</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-tik"/></svg>Git deposundan kurulum ve güncelleme</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-tik"/></svg>PostgreSQL veritabanı</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-tik"/></svg>Canlı kayıtlar</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-tik"/></svg>Her site için ayrı Linux kullanıcısı</li>
+              <li><svg viewBox="0 0 16 16" aria-hidden="true"><use href="#i-tik"/></svg>Türkçe panel ve e-posta desteği</li>
+            </ul>
+            <a class="btn" href="mailto:hello@sorvia.net?subject=Sorvia%20Eco%20web%20hosting%20teklifi&amp;body=Merhaba%2C%0D%0A%0D%0AAlan%20ad%C4%B1m%3A%20%0D%0ASite%20t%C3%BCr%C3%BC%20(statik%20site%20ya%20da%20Node.js)%3A%20%0D%0AKa%C3%A7%20site%3A%20%0D%0AGit%20deposu%20(varsa)%3A%20%0D%0A">Teklif isteyin</a>
+          </article>
+          <article class="paket">
+            <div class="p-bas">
+              <span class="mod-ikon pn" aria-hidden="true">PN</span>
+              <div><h3>Oyun sunucuları</h3><span class="p-kod">srvPanel</span></div>
+              <span class="rozet sonra">Yakında</span>
+            </div>
+            <p>Minecraft gibi oyunlar ve Discord botları için sunucular, aynı panelden.</p>
+            <a class="haber" href="mailto:hello@sorvia.net?subject=Oyun%20sunucular%C4%B1%20a%C3%A7%C4%B1l%C4%B1nca%20haber%20verin">Açılınca haber alın</a>
+          </article>
+          <article class="paket">
+            <div class="p-bas">
+              <span class="mod-ikon vd" aria-hidden="true">VD</span>
+              <div><h3>Sanal sunucular</h3><span class="p-kod">srvVDS</span></div>
+              <span class="rozet sonra">Yakında</span>
+            </div>
+            <p>Kendi işletim sisteminizi kurup yöneteceğiniz sanal makineler.</p>
+            <a class="haber" href="mailto:hello@sorvia.net?subject=Sanal%20sunucular%20a%C3%A7%C4%B1l%C4%B1nca%20haber%20verin">Açılınca haber alın</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum" id="sss">
+      <div class="kap sss">
+        <div class="bolum-bas">
+          <h2>Sık sorulan sorular</h2>
+          <p>Cevabını bulamadığınız bir soru varsa <a href="mailto:support@sorvia.net">support@sorvia.net</a> adresine yazın ya da <a href="https://discord.gg/sorvia">Discord sunucumuza</a> gelin.</p>
+        </div>
+        <div class="sorular">
+          <details>
+            <summary>Hangi siteleri barındırabilirim?</summary>
+            <p>Statik siteleri (düz HTML ya da React, Vite, Astro gibi araçların çıktısı) ve Node.js 22 ya da 24 ile çalışan uygulamaları (Next.js, Express, Nest ve benzerleri). PHP ve WordPress desteği yol haritamızda.</p>
+          </details>
+          <details>
+            <summary>SSL sertifikası için ayrıca ödeme yapar mıyım?</summary>
+            <p>Hayır. Her alan adına ücretsiz sertifika kendiliğinden alınır ve süresi dolmadan yenilenir.</p>
+          </details>
+          <details>
+            <summary>Alan adımı size taşımam gerekiyor mu?</summary>
+            <p>Hayır. Alan adınız şu an nerede kayıtlıysa orada kalır. Yalnızca panelin gösterdiği DNS kaydını eklersiniz.</p>
+          </details>
+          <details>
+            <summary>Dosyalarımı nasıl yüklerim?</summary>
+            <p>Şimdilik git deposundan: GitHub ya da GitLab gibi bir yerdeki herkese açık deponuzun https adresini verirsiniz, panel kodu oradan çeker. Özel depo desteği ve dosya yöneticisi yakında.</p>
+          </details>
+          <details>
+            <summary>Güncelleme sırasında sitem kapanır mı?</summary>
+            <p>Yeni sürüm ayrı bir klasörde hazırlanırken eski sürüm yayında kalır; geçiş, yeni sürüm hazır olduğunda yapılır. Node.js uygulamalarında süreç yeniden başlarken birkaç saniyelik bir kesinti olabilir. Yeni sürüm açılmazsa site önceki sürüme kendiliğinden döner.</p>
+          </details>
+          <details>
+            <summary>Destek nasıl alırım?</summary>
+            <p><a href="mailto:support@sorvia.net">support@sorvia.net</a> adresine yazabilir ya da <a href="https://discord.gg/sorvia">Discord sunucumuzdan</a> bize ulaşabilirsiniz. Destek Türkçedir.</p>
+          </details>
+          <details>
+            <summary>Hesabımı nasıl açarım?</summary>
+            <p>Hesapları şimdilik ekibimiz açıyor. <a href="mailto:hello@sorvia.net">hello@sorvia.net</a> adresine sitenizi ve ihtiyacınızı yazın; paketinizi birlikte seçip hesabınızı açalım. Parolanızı belirleyeceğiniz bağlantı e-postanıza gelir.</p>
+          </details>
+          <details>
+            <summary>Oyun sunucusu ya da VPS alabilir miyim?</summary>
+            <p>Henüz değil. İkisi de aynı panele gelecek; açıldığında haber almak için <a href="mailto:hello@sorvia.net">hello@sorvia.net</a> adresine yazın.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="son">
+      <div class="kap">
+        <div class="son-kart">
+          <div class="halka halka-kalin" aria-hidden="true"></div>
+          <h2>Sitenizi birlikte yayına alalım</h2>
+          <p>Alan adınızı ve ne kurmak istediğinizi yazın; size uygun paketi ve fiyatı e-postayla gönderelim.</p>
+          <div class="eylem">
+            <a class="btn" href="mailto:hello@sorvia.net?subject=Sorvia%20Eco%20web%20hosting%20teklifi&amp;body=Merhaba%2C%0D%0A%0D%0AAlan%20ad%C4%B1m%3A%20%0D%0ASite%20t%C3%BCr%C3%BC%20(statik%20site%20ya%20da%20Node.js)%3A%20%0D%0AKa%C3%A7%20site%3A%20%0D%0AGit%20deposu%20(varsa)%3A%20%0D%0A">Teklif isteyin</a>
+            <a class="btn ik-hap" href="https://discord.gg/sorvia">Discord'da sorun</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt">
+    <div class="kap alt-ic">
+      <div>
+        <a class="marka" href="#"><b aria-hidden="true">S</b>Sorvia Eco</a>
+        <p>Sorvia Eco, Sorvia'nın hosting hizmetidir. Web hosting bugün açık; oyun sunucuları ve sanal sunucular aynı panele gelecek.</p>
+      </div>
+      <nav aria-label="Site">
+        <h3>Site</h3>
+        <ul>
+          <li><a href="#ozellikler">Özellikler</a></li>
+          <li><a href="#nasil">Nasıl çalışır</a></li>
+          <li><a href="#paketler">Paketler</a></li>
+          <li><a href="#sss">Sık sorulan sorular</a></li>
+          <li><a href="https://eco-test.sorvia.net/giris">Müşteri girişi</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h3>İletişim</h3>
+        <ul>
+          <li><span>Satış:</span> <a href="mailto:hello@sorvia.net">hello@sorvia.net</a></li>
+          <li><span>Destek:</span> <a href="mailto:support@sorvia.net">support@sorvia.net</a></li>
+          <li><a href="https://discord.gg/sorvia">Discord sunucusu</a></li>
+          <li><a href="https://sorvia.net">sorvia.net</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="kap alt-son">
+      <span>© 2026 Sorvia</span>
+      <a href="https://sorvia.net/yasal/gizlilik-politikasi">Gizlilik politikası</a>
+      <a href="https://sorvia.net/yasal/kvkk">KVKK aydınlatma metni</a>
+      <span class="cerez">Bu site çerez ve izleme kodu kullanmaz.</span>
+    </div>
+  </footer>
+
+  <script>
+    // Telefondaki menü: bir bölüme gidince kendiliğinden kapansın.
+    document.querySelectorAll(".menu-ic a").forEach(function (a) {
+      a.addEventListener("click", function () { a.closest("details").open = false; });
+    });
+  </script>
+</body>
+</html>

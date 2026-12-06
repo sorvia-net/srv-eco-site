@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Sorvia Eco paylaşım görseli (1200×630)</title>
+  <!-- Paylaşım görselinin kaynağı. Değişirse 1200x630 pencerede ekran görüntüsü alıp
+       site/assets/og.png olarak kaydedin (README.md, "Paylaşım görseli"). -->
+  <style>
+    @font-face { font-family: "Poppins"; font-weight: 400; src: url("../site/assets/fonts/poppins-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+    @font-face { font-family: "Poppins"; font-weight: 400; src: url("../site/assets/fonts/poppins-400-latin-ext.woff2") format("woff2"); unicode-range: U+0100-0130, U+0132-02BA; }
+    @font-face { font-family: "Poppins"; font-weight: 500; src: url("../site/assets/fonts/poppins-500-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+    @font-face { font-family: "Poppins"; font-weight: 500; src: url("../site/assets/fonts/poppins-500-latin-ext.woff2") format("woff2"); unicode-range: U+0100-0130, U+0132-02BA; }
+    @font-face { font-family: "Poppins"; font-weight: 600; src: url("../site/assets/fonts/poppins-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+    @font-face { font-family: "Poppins"; font-weight: 600; src: url("../site/assets/fonts/poppins-600-latin-ext.woff2") format("woff2"); unicode-range: U+0100-0130, U+0132-02BA; }
+    html, body { margin: 0; background: #000; }
+    .kare {
+      position: relative; overflow: hidden; width: 1200px; height: 630px; padding: 76px 80px; box-sizing: border-box;
+      background: radial-gradient(900px 420px at 30% -20%, #ffffff14, transparent 64%), #000;
+      color: #f4f4f4; font-family: "Poppins", sans-serif;
+    }
+    .halka { position: absolute; left: 50%; top: 50%; aspect-ratio: 1; border-radius: 50%; }
+    .kalin {
+      width: 1100px; transform: translate(-6%, -46%) rotate(-24deg) scaleY(.44);
+      background:
+        radial-gradient(closest-side, transparent 63%, #ffffff17 71%, transparent 78%, #ffffff0c 90%, transparent 97%),
+        conic-gradient(from 200deg, #050505 0deg, #2c2c2c 24deg, #cfcfcf 38deg, #2a2a2a 52deg, #070707 92deg, #050505 160deg, #3d3d3d 188deg, #f5f5f5 204deg, #343434 220deg, #070707 262deg, #050505 360deg);
+      -webkit-mask: radial-gradient(closest-side, transparent 62%, #000 63.5%, #000 98.4%, transparent 100%);
+      mask: radial-gradient(closest-side, transparent 62%, #000 63.5%, #000 98.4%, transparent 100%);
+    }
+    .ince {
+      width: 1500px; transform: translate(-14%, -42%) rotate(-31deg) scaleY(.4); opacity: .6;
+      background: conic-gradient(from 170deg, #000 0deg, #000 120deg, #5a5a5a 170deg, #f0f0f0 186deg, #3a3a3a 200deg, #000 240deg, #000 360deg);
+      -webkit-mask: radial-gradient(closest-side, transparent 97%, #000 97.6%, #000 99.4%, transparent 100%);
+      mask: radial-gradient(closest-side, transparent 97%, #000 97.6%, #000 99.4%, transparent 100%);
+    }
+    .ic { position: relative; z-index: 1; display: flex; flex-direction: column; height: 100%; }
+    .marka { display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 600; letter-spacing: -.01em; }
+    .marka b { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: radial-gradient(circle at 32% 26%, #fff 0%, #d4d4d4 42%, #6c6c6c 100%); color: #0a0a0a; font-size: 25px; box-shadow: 0 0 0 1px #ffffff26, 0 10px 28px -8px #ffffff55; }
+    h1 { width: fit-content; margin: auto 0 14px; padding-bottom: .1em; font-size: 76px; line-height: 1.04; font-weight: 500; letter-spacing: -.04em; background: linear-gradient(90deg, #fff 0%, #f1f1f1 40%, #8a8a8a 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    p { margin: 0; max-width: 640px; color: #a6a6a6; font-size: 27px; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <div class="kare">
+    <div class="halka ince"></div>
+    <div class="halka kalin"></div>
+    <div class="ic">
+      <div class="marka"><b>S</b>Sorvia Eco</div>
+      <h1>Alan adınızı yazın,<br>gerisi panelin işi.</h1>
+      <p>Statik siteler ve Node.js uygulamaları için web hosting. Türkçe panel, kendiliğinden SSL.</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -56,9 +56,17 @@ kopyalayın.
 ## Panel görüntülerini yenilemek
 
 Görüntüler yerel geliştirme panelinde örnek verilerle alındı: müşteri "Örnek Mağaza", alan adları
-`*.example.com`, düğüm `web-01.example.net`. Pencere 1440×900 (telefon 390×844), cihaz ölçeği 2.
-Masaüstü görüntüleri 1920×1200'e küçültülüp WebP (kalite 84) olarak kaydedildi. Çekmeden önce Next
-geliştirme göstergesini kaldırın: `document.querySelector('nextjs-portal')?.remove()`.
+`*.example.com`, düğüm `web-01.example.net`. Örnek veriyi srv-eco deposundaki `panel/scripts/vitrin.ts`
+kurar; betik yalnız yerel veritabanında çalışır, başka bir `DATABASE_URL` görürse durur.
+
+1. srv-eco deposunda yerel paneli açın (`panel/` içinde `npm run dev`, adres http://127.0.0.1:3740).
+2. Örnek veriyi kurun: `npx tsx scripts/vitrin.ts --hazirla`
+3. Çıktıdaki `oturum` değerini tarayıcıda `srveco_oturum` çerezine yazın; müşteri paneli
+   Örnek Mağaza olarak açılır.
+4. Pencere 1440×900 (telefon 390×844), cihaz ölçeği 2. Çekmeden önce Next geliştirme göstergesini
+   kaldırın: `document.querySelector('nextjs-portal')?.remove()`. Masaüstü görüntülerini 1920×1200'e
+   küçültüp WebP (kalite 84) olarak `site/assets/panel/` altına kaydedin.
+5. İş bitince örnek veriyi silin: `npx tsx scripts/vitrin.ts --temizle`
 
 ## Paylaşım görseli ve simge
 

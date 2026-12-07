@@ -29,7 +29,7 @@ Site https://eco.sorvia.net adresinde, Sorvia Eco panelinden kurulu bir statik s
 
 | | |
 |---|---|
-| Panel | test paneli (eco-test), müşteri **Sorvia**, kurulum adı `ecosite` |
+| Panel | `panel.eco.sorvia.net` (şimdilik test makinesinde), müşteri **Sorvia**, kurulum adı `ecosite` |
 | Kaynak | bu depo, `main` dalı |
 | Çıktı klasörü | `site`, inşa adımı yok |
 | DNS | `eco.sorvia.net` CNAME `n1.eco-test.sorvia.net` (Cloudflare, proxy kapalı; sertifikayı sunucudaki Caddy alıyor) |
@@ -43,9 +43,9 @@ Depo herkese açık, çünkü panel şimdilik yalnız açık depoları çekebili
 
 - **Test makinesi.** Site şimdilik test makinesinde duruyor. Asıl sunucu kurulunca orada yeni bir
   kurulum açıp `eco.sorvia.net` kaydını yeni düğüme çevirin.
-- **Panel adresi.** "Müşteri girişi" bağlantıları test paneline gidiyor
-  (`https://eco-test.sorvia.net/giris`). Panelin asıl adresi belli olunca hepsini değiştirin:
-  `grep -rn eco-test site/`
+- **Panel adresi.** "Müşteri girişi" bağlantıları `https://panel.eco.sorvia.net/giris` adresine gidiyor.
+  Bu ad şimdilik test makinesini gösteren bir CNAME; asıl sunucu kurulunca kayıt oraya çevrilir,
+  sitedeki bağlantılar değişmez.
 - **Fiyatlar.** Paket fiyatları belli olmadığı için sitede fiyat yok; düğmeler e-postayla teklif istiyor.
 - **Hizmet sözleşmesi.** Sayfanın altındaki gizlilik ve KVKK bağlantıları sorvia.net'teki genel
   metinlere gidiyor. Satışa başlamadan önce hosting hizmetine özel bir hizmet sözleşmesi gerekiyor;

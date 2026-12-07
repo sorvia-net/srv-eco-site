@@ -29,6 +29,7 @@
     <symbol id="i-kurulum" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16ZM3.3 7 12 12l8.7-5M12 22V12"/></symbol>
     <symbol id="i-kilit" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
     <symbol id="i-alan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></symbol>
+    <symbol id="i-dosya" viewBox="0 0 24 24"><path d="M3 7.5A1.5 1.5 0 0 1 4.5 6h4.4l1.8 2h8.8A1.5 1.5 0 0 1 21 9.5v8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M12 11v5M9.5 13.5 12 11l2.5 2.5"/></symbol>
     <symbol id="i-yenile" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.8-4M4 4v4h4M4 13a8 8 0 0 0 14.8 4M20 20v-4h-4"/></symbol>
     <symbol id="i-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M12 15h5"/></symbol>
     <symbol id="i-veritabani" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="2.5"/><path d="M4 5.5v13c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-13M4 12c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5"/></symbol>
@@ -145,11 +146,13 @@
           <p>Bu listedekilerin hepsi bugün çalışıyor. Henüz gelmeyenleri ayrıca yazdık.</p>
         </div>
         <ul class="ozellikler">
-          <li><span class="simge"><svg class="ik"><use href="#i-kurulum"/></svg></span><h3>Statik site ve Node.js</h3><p>Düz HTML ya da React, Vite, Astro çıktısı; Next.js, Express gibi Node.js 22 ve 24 uygulamaları. Kurulum git deposundan yapılır.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-kurulum"/></svg></span><h3>Statik site ve Node.js</h3><p>Düz HTML ya da React, Vite, Astro çıktısı; Next.js, Express gibi Node.js 22 ve 24 uygulamaları. Statik siteyi boş açıp dosyalarınızı yükleyebilir ya da git deposundan kurabilirsiniz.</p></li>
           <li><span class="simge"><svg class="ik"><use href="#i-kilit"/></svg></span><h3>Kendiliğinden SSL</h3><p>Her alan adına ücretsiz sertifika alınır ve süresi dolmadan yenilenir. Kök alan adına www yönlendirmesi de eklenir.</p></li>
           <li><span class="simge"><svg class="ik"><use href="#i-alan"/></svg></span><h3>Kendi alan adınız</h3><p>Alan adınızı taşımanız gerekmez. Panel, alan adı sağlayıcınızda hangi kaydı açacağınızı gösterir.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-tik"/></svg></span><h3>DNS ve SSL denetimi</h3><p>Panel, alan adınızın sunucuya doğru yönlenip yönlenmediğini, kaydın her yere yayılıp yayılmadığını ve sertifikanın durumunu gösterir. Bir şey yanlışsa neyi düzelteceğinizi yazar.</p></li>
           <li><span class="simge"><svg class="ik"><use href="#i-yenile"/></svg></span><h3>Başlatın, durdurun, güncelleyin</h3><p>Hepsi tek düğme. Güncellerken yeni sürüm ayrı bir klasörde hazırlanır, eski sürüm o sırada yayında kalır. Yeni sürüm açılmazsa site önceki sürüme döner.</p></li>
           <li><span class="simge"><svg class="ik"><use href="#i-terminal"/></svg></span><h3>Canlı kayıtlar</h3><p>Uygulamanızın çıktısını panelden canlı izleyin. Hata ararken sunucuya bağlanmanız gerekmez.</p></li>
+          <li><span class="simge"><svg class="ik"><use href="#i-dosya"/></svg></span><h3>Dosya yöneticisi</h3><p>cPanel'den bildiğiniz düzen: sürükleyip bırakarak yükleyin, panelde düzenleyin, .zip açın ya da sıkıştırın, izinleri değiştirin. Silinen dosya 7 gün çöp kutusunda bekler.</p></li>
           <li><span class="simge"><svg class="ik"><use href="#i-veritabani"/></svg></span><h3>PostgreSQL veritabanı</h3><p>Node.js uygulamanıza kendi veritabanı açılır; bağlantı adresi DATABASE_URL ortam değişkeniyle gelir.</p></li>
           <li><span class="simge"><svg class="ik"><use href="#i-kalkan"/></svg></span><h3>Her site kendi alanında</h3><p>Her site sunucuda ayrı bir Linux kullanıcısıyla çalışır. Bir sitedeki sorun öteki sitelerin dosyalarına ulaşamaz.</p></li>
           <li><span class="simge"><svg class="ik"><use href="#i-anahtar"/></svg></span><h3>Hesabınız sizde</h3><p>Parolanızı kendiniz belirlersiniz, unutursanız e-postayla yenilersiniz. Açık oturumlarınızı görür, öteki cihazlardakileri tek düğmeyle kapatırsınız.</p></li>
@@ -158,7 +161,6 @@
           <h3>Yakında</h3>
           <ul>
             <li>Yedekler</li>
-            <li>Dosya yöneticisi</li>
             <li>Özel git depoları</li>
             <li>Zamanlanmış işler</li>
             <li>E-posta hesapları</li>
@@ -178,9 +180,9 @@
         </div>
         <ol class="akis">
           <li><span class="no">1</span><h3>Hesabınız açılır</h3><p>Bize yazın, paketinizi birlikte seçelim. Hesabınız açılınca parolanızı belirleyeceğiniz bağlantı e-postanıza gelir.</p></li>
-          <li><span class="no">2</span><h3>Sitenizi tanımlarsınız</h3><p>Panelde site türünü seçer, alan adınızı ve git deposunun adresini yazarsınız.</p></li>
-          <li><span class="no">3</span><h3>DNS kaydını eklersiniz</h3><p>Panel, alan adı sağlayıcınızda açmanız gereken kaydı gösterir:</p>
-            <dl class="dns-kayit"><dt>Tür</dt><dd>CNAME</dd><dt>Ad</dt><dd>magaza.example.com</dd><dt>Hedef</dt><dd>web-01.example.net</dd></dl>
+          <li><span class="no">2</span><h3>Sitenizi tanımlarsınız</h3><p>Panelde site türünü seçer, alan adınızı yazarsınız. Dosyalarınızı dosya yöneticisiyle yüklersiniz ya da panel git deponuzdan çeker.</p></li>
+          <li><span class="no">3</span><h3>DNS kaydını eklersiniz</h3><p>Panel, alan adı sağlayıcınızda açmanız gereken kaydı gösterir ve doğru girilip girilmediğini denetler:</p>
+            <dl class="dns-kayit"><dt>Tür</dt><dd>CNAME</dd><dt>Ad</dt><dd>magaza</dd><dt>Değer</dt><dd>web-01.example.net</dd></dl>
           </li>
           <li><span class="no">4</span><h3>Siteniz yayında</h3><p>Kayıt yayıldığında siteniz açılır, SSL sertifikası kendiliğinden kurulur.</p></li>
         </ol>
@@ -250,11 +252,11 @@
           </details>
           <details>
             <summary>Alan adımı size taşımam gerekiyor mu?</summary>
-            <p>Hayır. Alan adınız şu an nerede kayıtlıysa orada kalır. Yalnızca panelin gösterdiği DNS kaydını eklersiniz.</p>
+            <p>Hayır. Alan adınız şu an nerede kayıtlıysa orada kalır. Yalnızca panelin gösterdiği DNS kaydını eklersiniz; panel kaydın doğru girildiğini, dünyaya yayılıp yayılmadığını ve sertifikanın alındığını gösterir.</p>
           </details>
           <details>
             <summary>Dosyalarımı nasıl yüklerim?</summary>
-            <p>Şimdilik git deposundan: GitHub ya da GitLab gibi bir yerdeki herkese açık deponuzun https adresini verirsiniz, panel kodu oradan çeker. Özel depo desteği ve dosya yöneticisi yakında.</p>
+            <p>İki yolu var. Boş açtığınız statik sitede panelin dosya yöneticisiyle: dosyalarınızı sürükleyip bırakırsınız, public_html klasörüne yüklenir ve hemen yayına çıkar. Ya da git deposundan: GitHub ya da GitLab gibi bir yerdeki herkese açık deponuzun https adresini verirsiniz, panel kodu oradan çeker. Özel depo desteği yakında.</p>
           </details>
           <details>
             <summary>Güncelleme sırasında sitem kapanır mı?</summary>
